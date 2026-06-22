@@ -1,0 +1,19 @@
+{
+  "sample_rate": 22050,
+  "n_mfcc": 13,
+  "n_fft": 2048,
+  "hop_length": 512,
+  "win_length": 2048,
+  "use_deltas": true,
+  "n_features": 39,
+  "max_frames": 246,
+  "mask_value": 0.0,
+  "normalize": "per_feature_zscore",
+  "model_path": "icssit_lstm_best.keras",
+  "label_encoder_path": "icssit_label_encoder.pkl",
+  "classes": ["anger", "disgust", "fear", "happy", "neutral", "sad", "surprise"],
+  "model_version": "icssit-lstm-v1.0",
+  "training_corpus_size": 7011,
+  "language": "Tamil",
+  "architecture": "BiLSTM (2 layers, 128 units) + Dense"
+}
